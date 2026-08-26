@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Website(2)",
+    "imageSrc": "projects/website (2).png",
+    "description": "A Community Tust website that shows project thats has been done by the trust  — built to level up my skills using modern technologies.",
+    "skills": ["HTML", "JavaScript", "CSS"],
+    "demo": "https://www.kwamlabaximbacommunitytrust.co.za",
+    "source": "https://github.com/ZamaPrimrose/kwaMlabas-website"
+  },
+  {
+    "title": "Ai-Chatbot",
+    "imageSrc": "projects/chat.png",
+    "description": "A real-time chat app with a sleek interface — built to practice frontend development and real-time communication. ",
+    "skills": ["JavaScript", "html", "CSS"],
+    "demo": "https://landbot.online/v3/H-2940045-C9V5MJLWN5LC9J2I/index.html",
+    "source": "https://github.com/ZamaPrimrose/Ai-Chatbot.git"
+  },
+  
+  {
+    "title": "Portfolio Web App",
+    "imageSrc": "projects/portfolio.png",
+    "description": "A personal website built to showcase my projects, skills, and experience as a developer. It features a clean, responsive design, smooth navigation, and a contact form. This project demonstrates my ability to create a professional and user-friendly online presence using HTML, CSS, JavaScript, and React.",
+    "skills": ["React", "Express", "Node","CSS", "MongoDB"],
+    "demo": "https://zamamlambo.netlify.app/",
+    "source": "https://github.com/ZamaPrimrose/Portfolio"
+  }
+]
